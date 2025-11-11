@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="no">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Oppgaver med synk</title>
+		<link rel="stylesheet" href="./styles.css">
+	</head>
+	<body>
+		<div class="container">
+			<h1>Oppgaver</h1>
+			<form id="new-task-form" autocomplete="off">
+				<input type="text" id="new-task-input" placeholder="Skriv en oppgave..." aria-label="Ny oppgave">
+				<button type="submit" id="add-btn">Legg til</button>
+			</form>
+			<div class="actions-bar">
+				<button id="clear-completed-btn" title="Slett alle ferdige">Slett ferdige</button>
+			</div>
+			<ul id="task-list" aria-live="polite"></ul>
+		</div>
+		<script src="./app.js" type="module"></script>
+	</body>
+</html>
+
+

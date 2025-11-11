@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Local data (acts as your local "cloud")
+data/db.json
+
+# Logs and OS noise
+npm-debug.log*
+logs/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+
